@@ -23,7 +23,7 @@ namespace Banc_Rares_Nicolae_Lab2.Pages.Publishers
 
         public async Task OnGetAsync()
         {
-            Publisher = await _context.Publisher.Include(b =>b.PublisherName).ToListAsync();
+            Publisher = await _context.Publisher.ToListAsync();
         }
     }
 }
